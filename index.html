@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>LEG: avance de Gestión Legal</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <img class="logo" src="img/logo.png" alt="Infinivirt Technologies">
+  <span class="tag">Proyecto LEG · Gestión Legal</span>
+  <h1>Cada solicitud legal con su caso, <em>y el robot haciendo lo repetitivo</em></h1>
+  <p class="lead">Así va la solución al 22/12/2026. Está funcionando en el ambiente de desarrollo, con datos ficticios.</p>
+  <div class="stats">
+    <div class="stat"><b>4</b><span>procesos construidos</span></div>
+    <div class="stat"><b>28</b><span>flujos automáticos activos</span></div>
+    <div class="stat"><b>1</b><span>portal para que clientes y proveedores suban documentos</span></div>
+    <div class="stat"><b>6</b><span>pasos de la vinculaci&oacute;n guiados de principio a fin</span></div>
+  </div>
+</div></header>
+<nav><div class="wrap"><a href="#verlo">Verlo funcionar</a><a href="#recorrido">El recorrido</a><a href="#procesos">Los procesos</a><a href="#estado">Cómo vamos</a></div></nav>
+<main class="wrap">
+
+<section id="verlo">
+  <h2>Verlo funcionar</h2>
+  <p class="sub">Capturas reales del ambiente de desarrollo, con clientes inventados.</p>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-s="s1">1. El cliente sube documentos</button>
+    <button role="tab" aria-selected="false" data-s="s2">2. Varios de una vez</button>
+    <button role="tab" aria-selected="false" data-s="s3">3. El caso en la app</button>
+    <button role="tab" aria-selected="false" data-s="s4">4. Todos los casos</button>
+  </div>
+  <figure class="shot on" id="s1"><img src="img/portal-cliente.png" alt="Portal de carga con los seis documentos que se piden a un cliente"><figcaption>El cliente recibe un enlace y ve solo lo que le falta entregar. No puede ver la carpeta.</figcaption></figure>
+  <figure class="shot" id="s2"><img src="img/portal-varios.png" alt="Ventana que asigna cada archivo a su documento"><figcaption>Puede elegir varios archivos: el portal sugiere a qué documento corresponde cada uno y él confirma.</figcaption></figure>
+  <figure class="shot" id="s3"><img src="img/app-caso.png" alt="Ficha de un caso de vinculación con sus botones"><figcaption>Legal ve el caso con su número y avanza con botones: pedir faltantes, enviar a estudio de crédito, informar concepto.</figcaption></figure>
+  <figure class="shot" id="s4"><img src="img/app-lista.png" alt="Lista de vinculaciones con estado y fecha límite"><figcaption>Todo queda en una lista, con estado y fecha límite.</figcaption></figure>
+</section>
+
+<section id="recorrido">
+  <h2>El recorrido de una vinculación</h2>
+  <p class="sub">Quién hace cada paso.</p>
+  <ol class="steps">
+    <li class="person"><i class="n">1</i><div><b>Comercial pide la vinculación <em class="pill">Persona</em></b><span>Diligencia un formulario con los datos del cliente.</span></div></li>
+    <li class="robot"><i class="n">2</i><div><b>Se abre el caso y se piden los documentos <em class="pill">Robot</em></b><span>Crea la carpeta, envía el correo con el enlace y pone la fecha límite.</span></div></li>
+    <li class="person"><i class="n">3</i><div><b>El cliente sube su expediente <em class="pill">Persona</em></b><span>Por el portal. Legal recibe el aviso de cada archivo.</span></div></li>
+    <li class="person"><i class="n">4</i><div><b>Estudio legal y de crédito <em class="pill">Persona</em></b><span>Legal da su concepto y Contabilidad estudia el crédito. Si faltan estados financieros, se pide aprobación.</span></div></li>
+    <li class="robot"><i class="n">5</i><div><b>Se informa la decisión <em class="pill">Robot</em></b><span>Carta de aprobación y contrato, u oferta, o carta de negación.</span></div></li>
+    <li class="person"><i class="n">6</i><div><b>Firma y habilitación <em class="pill">Persona</em></b><span>Legal definió que se firma con DocuSign; mientras llega la cuenta de prueba, la firma se registra a mano. Luego se avisa que el cliente puede activarse.</span></div></li>
+  </ol>
+</section>
+
+<section id="procesos">
+  <h2>Los cuatro procesos</h2>
+  <p class="sub">Qué hace cada uno hoy.</p>
+  <div class="grid">
+    <div class="card"><span class="st ok">Construido</span><h3>Vinculación de clientes</h3><p>Documentos según el tipo de cliente, estudio, aprobación, contrato u oferta y habilitación.</p></div>
+    <div class="card"><span class="st ok">Construido</span><h3>Proveedores</h3><p>Documentos según sea ocasional o crítico, concepto legal, contrato y vencimientos.</p></div>
+    <div class="card"><span class="st wip">Falta el calendario real</span><h3>Obligaciones legales</h3><p>Revisa a diario, avisa antes de vencer, reitera y escala.</p></div>
+    <div class="card"><span class="st ok">Construido</span><h3>Asesorías</h3><p>Entran por formulario con prioridad: alta 4 horas, media 1 día hábil, baja 2.</p></div>
+  </div>
+</section>
+
+<section id="estado">
+  <h2>Cómo vamos</h2>
+  <p class="sub">Lo que está y lo que falta.</p>
+  <div class="grid">
+    <div class="card"><h3>Listo en desarrollo</h3><ul class="chk">
+      <li>Proceso actual (AS IS) y propuesto (TO BE) aprobados</li>
+      <li>App de Legal y base de datos</li>
+      <li>28 flujos automáticos</li>
+      <li>Portal de carga de documentos</li>
+      <li>Tres roles de acceso creados</li>
+
+    </ul></div>
+    <div class="card"><h3>Falta</h3><ul class="chk todo">
+      <li>Calendario de obligaciones (Legal, 15/01/2027 o antes)</li>
+      <li>Confirmar plazos y permisos (Legal)</li>
+
+      <li>Revisión del portal (Ciberseguridad)</li>
+      <li>Autorización para pruebas y producción</li>
+      <li>Firma con DocuSign (falta la cuenta de prueba)</li>
+    </ul></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Uso interno de Infinivirt · Process Automation &amp; Digital Solutions</div></footer>
+<script>
+document.querySelectorAll('.tabs button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var s = b.closest('section');
+    s.querySelectorAll('.tabs button').forEach(function (x) { x.setAttribute('aria-selected', x === b); });
+    s.querySelectorAll('.shot').forEach(function (f) { f.classList.toggle('on', f.id === b.dataset.s); });
+  });
+});
+</script>
+</body>
+</html>

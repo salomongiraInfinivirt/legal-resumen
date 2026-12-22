@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Gestión de proveedores: Compras y Legal</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <img class="logo" src="img/logo.png" alt="Infinivirt Technologies">
+  <span class="tag">Proceso transversal · Compras y Legal</span>
+  <h1>Del primer documento al contrato firmado, <em>en un solo caso que ven las dos áreas</em></h1>
+  <p class="lead">Así va la gestión de proveedores al 22/12/2026. Está en el ambiente de desarrollo, con datos ficticios.</p>
+  <div class="stats">
+    <div class="stat"><b>2</b><span>tipos de proveedor: ocasional y crítico</span></div>
+    <div class="stat"><b>1</b><span>enlace para que el proveedor suba sus documentos y el contrato</span></div>
+    <div class="stat"><b>30</b><span>días antes del preaviso se recuerda el vencimiento del contrato</span></div>
+  </div>
+</div></header>
+<nav><div class="wrap"><a href="#verlo">Verlo funcionar</a><a href="#recorrido">El recorrido</a><a href="#documentos">Documentos</a><a href="#estado">Qué necesitamos</a></div></nav>
+<main class="wrap">
+
+<section id="verlo">
+  <h2>Verlo funcionar</h2>
+  <p class="sub">Capturas reales del ambiente de desarrollo, con un proveedor inventado.</p>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-s="p1">1. El proveedor sube documentos</button>
+    <button role="tab" aria-selected="false" data-s="p2">2. Y luego el contrato</button>
+  </div>
+  <figure class="shot on" id="p1"><img src="img/portal-proveedor.png" alt="Portal con los documentos de un proveedor"><figcaption>El proveedor recibe un enlace con la lista de su categoría. No ve la carpeta.</figcaption></figure>
+  <figure class="shot" id="p2"><img src="img/portal-contrato.png" alt="Portal con la fila para subir el contrato"><figcaption>Cuando el concepto legal es favorable, el mismo enlace permite subir el contrato. Legal recibe el aviso y lo revisa.</figcaption></figure>
+</section>
+
+<section id="recorrido">
+  <h2>El recorrido de un proveedor</h2>
+  <p class="sub">Quién hace cada paso.</p>
+  <ol class="steps">
+    <li class="person"><i class="n">1</i><div><b>Se crea el caso <em class="pill">Compras y Legal</em></b><span>Con la categoría del proveedor. Hoy se crea en la app de Legal; no hay conexión con la app de Compras.</span></div></li>
+    <li class="robot"><i class="n">2</i><div><b>Se piden los documentos <em class="pill">Robot</em></b><span>Correo con el enlace, carpeta del caso y fecha límite.</span></div></li>
+    <li class="person"><i class="n">3</i><div><b>El proveedor los sube <em class="pill">Proveedor</em></b><span>Si alguno no es posible, por ejemplo en una compra rápida, la excepción queda anotada.</span></div></li>
+    <li class="person"><i class="n">4</i><div><b>Concepto legal <em class="pill">Legal</em></b><span>Favorable o desfavorable. Un proveedor crítico siempre pasa a contrato.</span></div></li>
+    <li class="person"><i class="n">5</i><div><b>Contrato y negociación <em class="pill">Proveedor y Legal</em></b><span>El proveedor sube su versión, Legal revisa y devuelve ajustes.</span></div></li>
+    <li class="person"><i class="n">6</i><div><b>Firma <em class="pill">Proveedor y Gerente General</em></b><span>Se firmará con DocuSign. Mientras llega la cuenta de prueba, se firma por fuera y el proveedor sube el firmado.</span></div></li>
+    <li class="robot"><i class="n">7</i><div><b>Seguimiento del contrato <em class="pill">Robot</em></b><span>Entra al calendario, avisa antes del preaviso y controla la renovación.</span></div></li>
+  </ol>
+</section>
+
+<section id="documentos">
+  <h2>Documentos que se piden</h2>
+  <p class="sub">Según la categoría del proveedor.</p>
+  <div class="grid">
+    <div class="card"><h3>Ocasional</h3><ul class="chk">
+      <li>RUT (se actualiza cada año)</li>
+      <li>Certificado de Cámara de Comercio (cada año)</li>
+      <li>Certificación bancaria</li>
+      <li>Documento del representante legal</li>
+    </ul></div>
+    <div class="card"><h3>Crítico (core del negocio)</h3><ul class="chk">
+      <li>Los del formulario de vinculación comercial (lista por confirmar)</li>
+      <li>Certificaciones de calidad, si aplica (cada año)</li>
+      <li>Estándares de seguridad y salud en el trabajo, si aplica (cada año)</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="estado">
+  <h2>Qué necesitamos de cada área</h2>
+  <p class="sub">Para ponerlo en marcha.</p>
+  <div class="grid">
+    <div class="card"><h3>Compras</h3><ul class="chk todo">
+      <li>Confirmar los documentos del proveedor crítico</li>
+      <li>Definir quién crea el caso y quién necesita acceso (no hay un rol para Compras)</li>
+      <li>Revisar el recorrido con nosotros</li>
+      <li>Definir cómo quiere enterarse de cada avance</li>
+    </ul></div>
+    <div class="card"><h3>Legal</h3><ul class="chk todo">
+      <li>Confirmar los días para recordar una firma pendiente (hoy 20)</li>
+      <li>Confirmar el aviso de vencimiento y la renovación</li>
+      <li>Validar la revisión del contrato y el registro de la firma</li>
+    </ul></div>
+    <div class="card"><h3>Todavía no está</h3><ul class="chk todo">
+      <li>La aprobación de Gerencia para la compra</li>
+      <li>Firma con DocuSign (falta la cuenta de prueba)</li>
+      <li>Conexión con la app de Compras y con Business Central</li>
+      <li>Revisión de Ciberseguridad antes de abrir el portal a proveedores reales</li>
+    </ul></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Uso interno de Infinivirt · Process Automation &amp; Digital Solutions</div></footer>
+<script>
+document.querySelectorAll('.tabs button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var s = b.closest('section');
+    s.querySelectorAll('.tabs button').forEach(function (x) { x.setAttribute('aria-selected', x === b); });
+    s.querySelectorAll('.shot').forEach(function (f) { f.classList.toggle('on', f.id === b.dataset.s); });
+  });
+});
+</script>
+</body>
+</html>
